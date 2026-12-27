@@ -3,6 +3,17 @@
 All notable changes to Ashbird Code are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.62] - 2026-12-27
+
+### Added
+
+- Paste (Ctrl+V), drop (hold Shift) or attach images in the chat box, up to 4 per message. They go with your request and are never saved with the chat.
+
+### Changed
+
+- A new request no longer carries over the screenshot of the page from the previous request.
+- Reading an image or binary file now points the agent at the image viewer, and one read is capped at 40,000 characters.
+
 ## [0.1.56] - 2026-11-27
 
 ### Changed
