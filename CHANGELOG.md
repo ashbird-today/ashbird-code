@@ -3,6 +3,13 @@
 All notable changes to Ashbird Code are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.63] - 2026-12-27
+
+### Fixed
+
+- A reopened chat now looks like it did live: tool cards instead of one block of text, your own messages without the attached file contents, and no internal check notes shown as if you had sent them.
+- Long-running background commands (downloads, builds) no longer make the agent check on them over and over. Each check now waits a while (10 s, then 30 s, then 60 s), returns as soon as the command finishes, and shows only the new output.
+
 ## [0.1.62] - 2026-12-27
 
 ### Added
