@@ -3,6 +3,19 @@
 All notable changes to Ashbird Code are listed here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.1.64] - 2027-01-02
+
+### Fixed
+
+- A command that runs past its time limit moves to the background and keeps running, instead of being stopped. The agent can wait for it, read its output or stop it.
+- Commands no longer hang on a pager, a Git sign-in prompt or an install question, and the agent is told when one seems to be waiting for input.
+- A failed call to the model is retried with a growing pause instead of ending the run. Stop still works right away during a pause.
+- If a model refuses a request with images, the agent tries again without them.
+
+### Changed
+
+- The welcome screen, tips and messages no longer quote old plan prices or a free trial. They point to ashbird.today/pricing, where the current plans are.
+
 ## [0.1.63] - 2026-12-27
 
 ### Fixed
